@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-07
+
+- Security: updated the `postcss-selector-parser` build dependency to a fixed version.
+
+AI-Model: claude-fable-5-2
+
 ## [0.6.1] - 2026-11-09
 
 ### Added
