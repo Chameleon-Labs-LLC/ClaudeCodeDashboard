@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.3] - 2026-12-16
+
+- Security: updated `vite` (GHSA-p4f5-76q4-ffq7) and `semver` (GHSA-rfgr-cjwv-66j6).
+
 ## [0.6.2] - 2026-12-07
 
 - Security: updated the `postcss-selector-parser` build dependency to a fixed version.
