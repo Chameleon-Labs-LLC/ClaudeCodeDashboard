@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.4] - 2026-12-17
+
+- tar-fs 2.1.6 (CVE-2026-145489).
+
 ## [0.6.3] - 2026-12-16
 
 - Security: updated `vite` (GHSA-p4f5-76q4-ffq7) and `semver` (GHSA-rfgr-cjwv-66j6).
