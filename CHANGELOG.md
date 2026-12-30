@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.5] - 2026-12-30
+
+- Security updates for development dependencies.
+
+Dependency manifests only, so no council review (local review in a comment). gitleaks passed.
+
+AI-Model: claude-opus-5-6
+
 ## [0.6.4] - 2026-12-17
 
 - tar-fs 2.1.6 (CVE-2026-145489).
