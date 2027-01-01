@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.7] - 2027-01-01
+
+- Security updates for dependencies.
+
+Dependency manifests only, so no council review (local review in a comment). gitleaks passed. `snyk test` on the new lockfile: only findings already known, none of them with a fix this repo can take.
+
+AI-Model: claude-opus-5-6
+
 ## [0.6.6] - 2026-12-31
 
 - Security update of the web framework and other libraries.
